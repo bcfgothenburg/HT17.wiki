@@ -1,0 +1,14 @@
+### Course: HT17 Unix with applications to next generation sequencing data (SC00025)
+<hr>
+
+
+Some exercises for the course:
+
+  * [Connecting to the server](https://github.com/bcfgothenburg/HT17/wiki/Unix-I:-Connecting-to-the-server) 
+  * [Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
+  * [Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
+  * [NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
+  * [Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Disease-causing-mutations) 
+  * [Attempt or murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Attempt-of-murder%3F) 
+
+
