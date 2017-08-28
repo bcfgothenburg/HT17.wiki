@@ -4,10 +4,12 @@
 
 Some exercises for the course:
 
-  * [Expression analysis](https://github.com/bcfgothenburg/HT17/wiki/Unix-I:-Connecting-to-the-server) 
-  * [GWAS](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
-  * [Methylation analysis](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
-  * [CGH analysis](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
+  * [Introduction to R and Bioconductor](https://github.com/bcfgothenburg/HT17/wiki/Introduction-to-R-and-Bioconductor) 
+  * [Introduction to statistics](https://github.com/bcfgothenburg/HT17/wiki/Introduction-to-statistics) 
+  * [Expression analysis](https://github.com/bcfgothenburg/HT17/wiki/Expression-analysis) 
+  * [GWAS](https://github.com/bcfgothenburg/HT17/wiki/GWAS) 
+  * [Methylation analysis](https://github.com/bcfgothenburg/HT17/wiki/Methylation-analysis) 
+  * [CGH analysis](https://github.com/bcfgothenburg/HT17/wiki/CGH-analysis) 
 
 
 
