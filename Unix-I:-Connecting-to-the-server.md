@@ -1,0 +1,26 @@
+## Course: VT17 Unix with applications to next generation sequencing data (SC00025)
+
+<hr>
+
+These exercises will cover the following:
+
+ * Commands: sed, cut, sort, uniq, comm, wget
+ * GUIS: html
+ * Compressing and packing files
+ * FOR loops
+ * Running bioinformatic tools: fastQC, annovar
+ * Installation of bioionformatics tools: Clustalw2
+
+### Before you start
+
+Connect to the server (albiorix.bioenv.gu.se).
+
+To do this use MobaXterm, a free Xserver with Linux utilities.
+
+Connect to the server using the account name and password handed in during the practical::
+
+    ssh -X your_account@albiorix.bioenv.gu.se
+
+<hr>
+
+### Next: [Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
