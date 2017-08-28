@@ -113,5 +113,5 @@ Donwload `Tonsils.tgz <https://github.com/bcfgothenburg/Courses/blob/master/Unix
 
 ***
 
-### Next: [NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-NGS-data-quality) 
-### Previous: [Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
+### Next: [Unix III: NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-NGS-data-quality) 
+### Previous: [Unix II: Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
