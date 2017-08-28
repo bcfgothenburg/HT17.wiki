@@ -23,4 +23,4 @@ Connect to the server using the account name and password handed in during the p
 
 <hr>
 
-### Next: [Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
+### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
