@@ -5,4 +5,4 @@
 
 ***
 ### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-III-Warm-up-exercises) 
-### Previous: [Unix I: Connecting to the server](https://github.com/bcfgothenburg/HT17/wiki/Unix-I:Connecting-to-the-server) 
+### Previous: [Unix I: Connecting to the server](https://github.com/bcfgothenburg/HT17/wiki/Unix-I:-Connecting-to-the-server) 
