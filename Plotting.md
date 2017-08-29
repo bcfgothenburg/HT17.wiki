@@ -5,5 +5,5 @@
 *	Use the `hist()` function to make histograms of the _circumference_ and _age_ (one at a time) from the data frame.
 
 ***
-### Previous: [Reading and writing text files](https://github.com/bcfgothenburg/HT17/wiki/Reading-and-writing-text-files)
 ### Next: [Install Packages](https://github.com/bcfgothenburg/HT17/wiki/Install-Packages)  
+### Previous: [Reading and writing text files](https://github.com/bcfgothenburg/HT17/wiki/Reading-and-writing-text-files)
