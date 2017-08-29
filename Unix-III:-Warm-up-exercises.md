@@ -8,11 +8,12 @@ we need to reformat our files.
 
 ## 1) Convert the file from *BED* to *CSV* format
 
-Download `refGene.bed <https://github.com/bcfgothenburg/Courses/blob/master/Unix/refGene.bed>`_. 
+Copy `refGene.bed` from `/home/marcela/unix/files/`. 
 Reformat the file so that:
  * there are only genes located within canonical chromosomes 
  * genes are sorted by position and
  * the chromosome name should read as ``13`` instead of ``chr13``
+ * and the columns should be separated by comma rather than a tab
 
 For example, the original file looks like:
 
@@ -25,7 +26,7 @@ For example, the original file looks like:
  chr6    138743180       138893668       NM_020464
 ```
 
-while your output should look like::
+and your output should look like:
 
 ```
 1,11873,14409,NR_046018
@@ -39,8 +40,9 @@ while your output should look like::
 
 ## 2) Create a table from a *VCF* file
 
-Download `ADK.snp.vcf <https://github.com/bcfgothenburg/Courses/blob/master/Unix/ADK.snp.vcf.gz>`_. This file format contains a list of SNPs and it is somehow difficult to
-read. So to make it easier, we will reformat the list so we have only the following columns::
+Copy `ADK.snp.vcf` from from `/home/marcela/unix/files/`. 
+This file format contains a list of SNPs and it is somehow difficult to
+read. So to make it easier, we will reformat the list so we have only the following columns:
 
 ```
  CHR     POS             ID            REF     ALT       GT       DP 
@@ -53,13 +55,14 @@ read. So to make it easier, we will reformat the list so we have only the follow
 
 ## 3) Filter and reformat a *TSV* file
 
-Download `occurrenceTable.txt <https://github.com/bcfgothenburg/Courses/blob/master/Unix/occurrenceTable.txt>`_. This table contains mutation counts for differents samples. Filter and reformat the
-file so we display a table with mutations that:
- * are from the ``CDR1`` region
- * have an aminoacid change
+Copy `occurrenceTable.txt` from from `/home/marcela/unix/files/`.
+This table contains mutation counts for different samples. Filter and reformat the file so we display a table with mutations that:
+
+ * are from the ``CDR1`` region _(look at the column names)_
+ * have an aminoacid change _(look at the data from the first column)_
  * have at least one count in any of the samples
 
-so it looks like::
+so it looks like:
 
 ```
  Mutation VH5_IgG1_CDR1  VH5_IgG3_CDR1   VH5_IgG8_CDR1   VH5_IgM1_CDR1   VH5_IgM3_CDR1   VH5_IgM8_CDR1
@@ -78,8 +81,8 @@ so it looks like::
 
 ## 4) Summarizing data
 
-Download `targetRegions.txt <https://github.com/bcfgothenburg/Courses/blob/master/Unix/targetRegions.txt>`_. These are the positions that were targeted for sequencing in a research project. 
-How many regions per chromosome were targeted? Make sure that the output looks like::
+Copy `targetRegions` from `/home/marcela/unix/files/`. These are the positions that were targeted for sequencing in a research project. 
+How many regions per chromosome were targeted? Make sure to order the data showing the chromosome with more regions on the top, like:
 
 ```
  8       chr1
@@ -93,11 +96,10 @@ How many regions per chromosome were targeted? Make sure that the output looks l
 
 ## 5) Convert a *FASTQ* file to *FASTA* format
 
-
 Although there are programs that can convert
 a fastq file format into fasta format within a single cmd line, let's give it a try.
 
-Donwload `Tonsils.tgz <https://github.com/bcfgothenburg/Courses/blob/master/Unix/Tonsils.tgz>`_, this tarball contains 2 fastq files. Use ``tar -xvzf Tonsils.tgz`` to *untar* the files. Your output file should look like::
+Copy `Tonsils.tgz` from `/home/marcela/unix/files/`. This tarball contains 2 fastq files. Use ``tar -xvzf Tonsils.tgz`` to *untar* the files. After converting the files, your output should should look like:
 
 ```
  >SRR628263.sra.3
@@ -113,5 +115,5 @@ Donwload `Tonsils.tgz <https://github.com/bcfgothenburg/Courses/blob/master/Unix
 
 ***
 
-### Next: [Unix III: NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-NGS-data-quality) 
+### Next: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
 ### Previous: [Unix II: Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
