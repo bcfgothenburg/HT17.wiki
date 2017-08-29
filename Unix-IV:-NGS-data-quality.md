@@ -1,87 +1,60 @@
-#### Course: HT17 Unix with applications to next generation sequencing data (SC00025)
+####Course: VT17 Unix with applications to next generation sequencing data (SC00025)
 
-**In this exercise, we will prioritize possible disease causing mutations**
+**In this exercise, we are going to inspect some NGS raw data to determine if the data is of good quality**
 
-Copy ``Samples.vcf.tar.gz`` from ``/home/marcela/unix/files`` and *untar* it. You will get five VCF files. [Here](https://en.wikipedia.org/wiki/Variant_Call_Format) is a quick reference to the VCF format.
+Copy ``brain_1.fastq.gz`` and ``brain_2.fastq.gz`` from ``/home/marcela/unix/files``
 
-Inspect the ``S1.vcf`` file and answer: 
+Have a look at the files.
 
-**Q1. How many SNPs do you have per chromosome?**
+As a quick reminder, fastq files look like this (a more thorough description [here](https://en.wikipedia.org/wiki/FASTQ_format)).
 
-**Q2. Are there any insertions or deletions? If so, how many?**
+        @ERR030882.1 HWI-BRUNOP16X_0001:3:1:3055:1085#0/1
+        NNTCAAGTTTCCGTTTTAAACACCTCTTCCTGTGTGGCTCGCTTGTTTTC
+        +
+        ##(('(((''1,-.-33348FFFFFFFFFF,8/1/77777FFFFFFFF<<
 
-The 7th column (FILTER) in a VCF file indicates which SNPs have passed certain thresholds
-(if you ``grep FILTER``
-on your VCF file, you can see which filters have been used)
+**Q1. How many reads are there in Read1 and Read2?**
 
-**Q3. How many SNPs have passed all these filters?**
+Let's look at the quality. 
 
-The 10th column in a VCF file, has information about the predicted genotype of the mutation:
+Remember that the fourth row indicates the quality of the sequence read.
+``#`` indicates a low nucleotide quality (=2).
 
- - 0/1 indicates Heterozygous, while
- - 1/1 indicates Homozygous
+If we say that sequences with more than 20 consecutive ``#``'s are bad quality reads,
 
-Save the homozygous mutations that have passed all thresholds into a new file (``S1.pass.homozygous.vcf``),
-including only the following columns: ``CHROM, POS, REF and ALT``, so it looks like:
+**Q2. Which is the percetage of bad quality reads, for both Read1 and Read2?**
 
-```
- chr1    131263  CCAGT   C
- chr1    162463  T       C
- chr1    714427  G       A
- chr1    715348  T       G
- chr1    715996  A       T
- chr1    723891  G       C
-```
-
-Sometimes we have a lot of samples to process in the same way. In this cases, we can use a *for-loop* to speed up things:
+To inspect the overall quality of the sequences,
+we will use [FastQC]( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/), which is already installed in the server. To know how to use the tool run:
 
 ```
-    for i in *vcf
-         do statement
-    done
+fastqc -h 
 ```
 
-Create filtered files for the other  samples (``S2``, ``S3``, ``S4`` and ``S5``) using a *for-loop*. 
-
-It is common to share this lists among your peers. So let's practice to pack and compress the files you have created:
+Once you have run the program, open the ``html`` reports and have a quick look:
 
 ```
-tar -cvzf SNP_pass_homozygous.tar.gz  *pass.homozygous.vcf 
+firefox name_of_the_file.html &
 ```
 
-**Q4. How many confident homozygous SNPs in chr14 are found in all samples?**
-
-Keep working with ``S1.vcf``. A common next step is to annotate our candidate SNPs to give priority to those
-SNPs in coding regions, specially those which nucleotide changes make an  impact the aminoacid
-composition of the protein. As usual, we need to modify our file to get the correct format to use
-for the annotation. We will use the [ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) package to annotate the SNPs.
-
-First use ``/home/marcela/bin/convert2annovar.pl`` and convert your ``vcf`` file to ``annovar`` format.
-Use the following arguments:
+Now filter the sequences with ``fastq_quality_filter``, a program from the
+[FASTX-Toolkit](http://hannonlab.cshl.edu/fastx_toolkit/commandline.html). Use the following settings:
 
 ```
- - format: vcf4
- - filter: pass
- - coverage: 50
+  - Minimum quality score to keep: 20
+  - Minimum percent of bases that must have 20 qualtiy: 50
+  - -Q 33
 ```
 
-Now, annotate the output file with ``/home/marcela/bin/table_annovar.pl`` using the following settings:
+**Q3. How many reads do you have now?**
 
-```
- - database-location: /home/marcela/bin/humandb/
- - buildver:                  hg19
- - protocol:                  refGene
- - operation:                 g
-```
 
-Don't forget to understand what these options mean!
+Run ``fastQC`` on the filtered files and compare their quality to the quality of the raw files.
 
-Several files will be created, for this excercise focus on the one with
-extension ``annovar.hg19_multianno.txt``. Have a look at the file, if you need more
-info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
+**Q4. What do you think about the quality of the data**
 
-**Q5. What are the top most mutated genes in ``S1`` that harbour aminoacid changes?**
 
 ***
-### Next: [Unix V: Attempt of murder?](https://github.com/bcfgothenburg/VT17/wiki/Unix-V:-Attempt-of-murder%3F) 
-### Previous: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/VT17/wiki/Unix-III:-NGS-data-quality) 
+### Next: [Unix V: Disease causing mutations](https://github.com/bcfgothenburg/VT17/wiki/Unix-IV:-Disease-causing-mutations) 
+### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
+
