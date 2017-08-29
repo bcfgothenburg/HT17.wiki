@@ -1,4 +1,4 @@
-## Course: HT17 Unix with applications to next generation sequencing data (SC00025)
+#### Course: HT17 Unix with applications to next generation sequencing data (SC00025)
 
 
 **Let's warm up!!**
