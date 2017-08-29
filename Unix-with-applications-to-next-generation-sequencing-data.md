@@ -12,3 +12,11 @@ Some exercises for the course:
   * [Attempt or murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Attempt-of-murder%3F) 
 
 
+These exercises will cover the following:
+
+ * Commands: sed, cut, sort, uniq, comm, wget
+ * GUIS: html
+ * Compressing and packing files
+ * FOR loops
+ * Running bioinformatic tools: fastQC, annovar
+ * Installation of bioionformatics tools: Clustalw2
