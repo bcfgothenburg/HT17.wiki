@@ -3,3 +3,7 @@
     *	The plot function has a parameter called `col` that sets the colors of the points. It needs one single color, or a vector as long as the plotted vectors. Colors can be defined both by text strings and by numbers. Make all points blue by adding `col="blue"` to the function call. Remember that different arguments need to be separated by commas.
     *	Plot the different trees in different colors by adding the _Tree_ column from the _Orange_ data frame as a `col` argument (instead of "blue").
 *	Use the `hist()` function to make histograms of the _circumference_ and _age_ (one at a time) from the data frame.
+
+***
+### Previous: [Reading and writing text files](https://github.com/bcfgothenburg/HT17/wiki/Reading-and-writing-text-files)
+### Next: [Install Packages](https://github.com/bcfgothenburg/HT17/wiki/Install-Packages)  
