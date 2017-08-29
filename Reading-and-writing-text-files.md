@@ -2,3 +2,8 @@
     *	Play around with the different arguments in `write.table()` and see what happens.
     *	Now use the `read.table()` function to read the same data into R again, and save it as `Orange_in`. 
     *	Are `Orange_in` and `Orange_out` identical? Use the `summary()` function on each of them. Is there any difference? 
+
+
+***
+### Previous: [Data Frames](https://github.com/bcfgothenburg/HT17/wiki/Data-Frames) 
+### Next: [Plotting](https://github.com/bcfgothenburg/HT17/wiki/Plotting)  
