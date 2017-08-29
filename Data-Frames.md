@@ -8,3 +8,6 @@
     *	Using square brackets `[]` you can now extract the part of the data frame that contains tree number 3. Remember that inside the square brackets you first tell which rows, then which columns you want to see, and an empty space means that all should be used. 
     *	Save this in a data frame called `Orange_out` in your script.
 
+***
+### Previous: [Working with scripts](https://github.com/bcfgothenburg/HT17/wiki/Working-with-scripts) 
+### Next: [Reading and writing text files](https://github.com/bcfgothenburg/HT17/wiki/Reading-and-writing-text-files)   
