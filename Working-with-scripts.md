@@ -16,5 +16,5 @@
         This is the case where the `print()` function will be needed (without it nothing will be printed in the console).
 
 ***
-### Previous: [Working with scripts](https://github.com/bcfgothenburg/HT17/wiki/Working-with-scripts) 
+### Previous: [Getting Started](https://github.com/bcfgothenburg/HT17/wiki/Getting-Started)  
 ### Next: [Data Frames](https://github.com/bcfgothenburg/HT17/wiki/Data-Frames)  
