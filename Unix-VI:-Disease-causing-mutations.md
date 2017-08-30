@@ -85,5 +85,5 @@ info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinforma
 **Q5. What are the top most mutated genes in ``S1`` that harbour aminoacid changes?**
 
 ***
-### Next: [Unix VI: Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Attempt-of-murder%3F) 
-### Previous: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
+### Next: [Unix VII: Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VII:-Attempt-of-murder%3F) 
+### Previous: [Unix V: Comparing gene expression methods](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Comparing-gene-expression-methods) 
