@@ -1,5 +1,6 @@
-#### Course: VT17 Unix with applications to next generation sequencing data (SC00025)
+_Course: VT17 Unix with applications to next generation sequencing data (SC00025)_
 
+***
 ### Before you start
 
 Connect to the server (albiorix.bioenv.gu.se).
