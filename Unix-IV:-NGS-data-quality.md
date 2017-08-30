@@ -1,5 +1,5 @@
-#### Course: HT17 Unix with applications to next generation sequencing data (SC00025)
-
+_Course: HT17 Unix with applications to next generation sequencing data (SC00025)_
+***
 **In this exercise, we are going to inspect some NGS raw data to determine if the data is of good quality**
 
 Copy ``brain_1.fastq.gz`` and ``brain_2.fastq.gz`` from ``/home/marcela/unix/files``
