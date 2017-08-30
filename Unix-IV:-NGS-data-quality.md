@@ -1,4 +1,4 @@
-####Course: VT17 Unix with applications to next generation sequencing data (SC00025)
+#### Course:HT17 Unix with applications to next generation sequencing data (SC00025)
 
 **In this exercise, we are going to inspect some NGS raw data to determine if the data is of good quality**
 
@@ -55,6 +55,6 @@ Run ``fastQC`` on the filtered files and compare their quality to the quality of
 
 
 ***
-### Next: [Unix V: Disease causing mutations](https://github.com/bcfgothenburg/VT17/wiki/Unix-IV:-Disease-causing-mutations) 
+### Next: [Unix V: Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Disease-causing-mutations) 
 ### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
 
