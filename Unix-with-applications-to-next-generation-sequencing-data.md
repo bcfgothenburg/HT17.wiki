@@ -14,7 +14,7 @@ Some exercises for the course:
 
 These exercises will cover the following:
 
- * Commands: sed, cut, sort, uniq, comm, wget
+ * Commands: sed, cut, sort, uniq, comm, wget, grep, find, wc, more
  * GUIS: html
  * Compressing and packing files
  * FOR loops
