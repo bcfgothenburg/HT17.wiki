@@ -1,4 +1,4 @@
-_Course: VT17 Unix with applications to next generation sequencing data (SC00025)_
+_Course: HT17 Unix with applications to next generation sequencing data (SC00025)_
 
 ***
 ### Before you start
