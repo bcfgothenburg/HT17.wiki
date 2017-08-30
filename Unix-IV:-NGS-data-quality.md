@@ -1,4 +1,4 @@
-#### Course:HT17 Unix with applications to next generation sequencing data (SC00025)
+#### Course: HT17 Unix with applications to next generation sequencing data (SC00025)
 
 **In this exercise, we are going to inspect some NGS raw data to determine if the data is of good quality**
 
