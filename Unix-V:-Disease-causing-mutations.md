@@ -1,4 +1,6 @@
-#### Course: HT17 Unix with applications to next generation sequencing data (SC00025)
+_Course: HT17 Unix with applications to next generation sequencing data (SC00025)_
+
+***
 
 **In this exercise, we will prioritize possible disease causing mutations**
 
