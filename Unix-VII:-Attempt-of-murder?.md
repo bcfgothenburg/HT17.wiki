@@ -2,6 +2,8 @@ _Course: HT17 Unix with applications to next generation sequencing data (SC00025
 
 ***
 
+This exercise is OPTIONAL
+
 **In this exercise you will do a phylogenetic analysis to determine if there is
 enough evidence to support an attempt of murder. The data and the whole story can be
 found in this [article](http://www.ncbi.nlm.nih.gov/pubmed/12388776). You will also practice how to install some software**
