@@ -13,7 +13,7 @@ cp /home/marcela/unix/files/day2.tar .
 extract the files in the archive
 
 ```
-tar -xvf day.tar
+tar -xvf day2.tar
 ```
 
 ## cat and redirection
