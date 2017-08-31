@@ -52,7 +52,7 @@ Now filter the sequences with ``fastq_quality_filter``, a program from the
 
 Run ``fastQC`` on the filtered files and compare their quality to the quality of the raw files.
 
-**Q5. What do you think about the quality of the data**
+**Q5. What do you think about the quality of the data?**
 
 
 ***
