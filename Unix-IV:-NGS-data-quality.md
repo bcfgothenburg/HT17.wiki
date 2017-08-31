@@ -43,9 +43,9 @@ Now filter the sequences with ``fastq_quality_filter``, a program from the
 [FASTX-Toolkit](http://hannonlab.cshl.edu/fastx_toolkit/commandline.html). Again, use  ``fastq_quality_filter -h`` to known how to run the tool. Use the following settings:
 
 ```
-  - Minimum quality score to keep: 30
-  - Minimum percent of bases that must have 30 qualtiy: 80
-  - -Q 33
+  * Minimum quality score to keep: 30
+  * Minimum percent of bases that must have 30 qualtiy: 80
+  * -Q 33
 ```
 
 **Q4. How many reads do you have now?**
