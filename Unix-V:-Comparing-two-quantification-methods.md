@@ -61,7 +61,7 @@ Run ``genome coverage`` using the flag ``-counts`` and requiring ``strandedness`
 
 **Q5. What is your command line?**
 
-Once you have inspected your count files (``Fly_gene.htseq`` and ``Fly_exon_uniq.counts``) create two lists, one for each gene, listing genes with more than 9999 of coverage, in other words, with a 5 digit coverage.
+Once you have inspected your count files (``Fly_gene.htseq`` and ``Fly_exon_uniq.counts``) create two lists, one for each gene, listing genes with more than 9999 of coverage, in other words, with a 5 digit coverage. Compare them.
 
 **Q6. How many highly covered genes are shared by the two methods?**
 
