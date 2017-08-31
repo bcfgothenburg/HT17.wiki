@@ -50,13 +50,13 @@ Create filtered files for the other  samples (``S2``, ``S3``, ``S4`` and ``S5``)
 It is common to share this lists among your peers. So let's practice to pack and compress the files you have created:
 
 ```
-tar -cvzf SNP_pass_homozygous.tar.gz  *pass.homozygous.vcf 
+tar -cvzf SNP_pass_homozygous.tar.gz *pass.homozygous.vcf 
 ```
 
 **Q5. How many confident homozygous SNPs in chr14 are found in all samples?**
 
 Keep working with ``S1.vcf``. A common next step is to annotate our candidate SNPs to give priority to those
-SNPs in coding regions, specially those which nucleotide changes make an  impact the aminoacid
+SNPs in coding regions, especially those which nucleotide changes make an  impact the aminoacid
 composition of the protein. As usual, we need to modify our file to get the correct format to use
 for the annotation. We will use the [ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) package to annotate the SNPs.
 
@@ -64,27 +64,27 @@ First use ``/home/marcela/bin/convert2annovar.pl`` and convert your ``vcf`` file
 Use the following arguments:
 
 ```
- - format: vcf4
- - filter: pass
- - coverage: 50
+ * format: vcf4
+ * filter: pass
+ * coverage: 50
 ```
 
 Now, annotate the output file with ``/home/marcela/bin/table_annovar.pl`` using the following settings:
 
 ```
- - database-location: /home/marcela/bin/humandb/
- - buildver:                  hg19
- - protocol:                  refGene
- - operation:                 g
+ * database-location:         /home/marcela/bin/humandb/
+ * buildver:                  hg19
+ * protocol:                  refGene
+ * operation:                 g
 ```
 
 Don't forget to understand what these options mean!
 
-Several files will be created, for this excercise focus on the one with
+Several files will be created, for this exercise focus on the one with
 extension ``annovar.hg19_multianno.txt``. Have a look at the file, if you need more
 info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
 
-**Q6. What are the top most mutated genes in ``S1`` that harbour aminoacid changes?**
+**Q6. What are the top most mutated genes in ``S1`` that harbor aminoacid changes?**
 
 ***
 ### Next: [Unix VII: Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VII:-Attempt-of-murder%3F) 
