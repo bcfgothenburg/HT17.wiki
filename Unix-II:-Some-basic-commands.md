@@ -26,7 +26,7 @@ Q2. What is the command to use if you want to append to the file **``all.txt``**
 
 Q3. You want to know if the SNP ``rs17098198`` is in the file **``ADK.snp.vcf``**. What is the command to use?
 
-Q4. How many lines are there in the file **``ADK.snp.vcf``**?
+Q4. How many header lines (those starting with #) are there in the file **``ADK.snp.vcf``**?
 
 Q5. In how many lines does the word ``PASS`` (which means the variant passed a set quality filter) occur in the file **``S1.vcf``**?
 
@@ -46,7 +46,7 @@ Q10. What is the command to sort the lines of the **``Homo_sapiens.chr10.gtf``**
 
 ## uniq
 
-Q11. See exercise 10. Extract the strand column from the file created in that exercise. Save the result to a new file. Use that file to answer the question: how many SNPs are on the plus and minus strands, respectively.
+Q11. See exercise 10. For the exons in the file created, extract the strand column and use it to answer the question: how many exons are on the plus and minus strands, respectively?
 
 ## find
 
