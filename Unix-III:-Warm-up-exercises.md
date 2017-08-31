@@ -95,24 +95,6 @@ How many regions per chromosome were targeted? Make sure to order the data showi
  4       chr5
 ```
 
-## 5) Convert a *FASTQ* file to *FASTA* format
-
-Although there are programs that can convert
-a fastq file format into fasta format within a single cmd line, let's give it a try.
-
-Copy `Tonsils.tgz` from `/home/marcela/unix/files/`. This tarball contains 2 fastq files. Use ``tar -xvzf Tonsils.tgz`` to *untar* the files. After converting the files, your output should should look like:
-
-```
- >SRR628263.sra.3
- NAATTCTTTTATTTACTACCTTTGCAGCATTTGAAAATCTATGAATAAAAAAGCTGTATCTTCTGTAATAGCTCAAATGTTAAAAAGAATGGGCATCGAC
- >SRR628263.sra.16
- NTCAAAGATTCGGATTCCATCAATCTCATCTCCGAAAAATTCAATCCGATAGGGTTGGAGTTGGTCGATCTCAAAGATATCTAAAATATCTCCTCGTAGA
- >SRR628263.sra.22
- NGATTTTACAGTCCGTCACATTCCAACCATACAATCCTTGTTCACAGCCATAGCGTATCCCCTCCATAACTGCATTTTGAAACGATTGATTTAAGTATCC
- >SRR628263.sra.24
- NCATAAACCCAGTCTTTCTCACCTGCTACAAACTCAGGTTGCCCCAATTTAAAGCCCATAGCCGTAAGCTTGGCCATGGCTTCGCGTAGCGAACAGTTGT
-```
-
 
 ***
 
