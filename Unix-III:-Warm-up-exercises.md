@@ -59,8 +59,8 @@ read. So to make it easier, we will reformat the list so we have only the follow
 Copy `occurrenceTable.txt` from from `/home/marcela/unix/files/`.
 This table contains mutation counts for different samples. Filter and reformat the file so we display a table with mutations that:
 
- * are from the ``CDR1`` region _(look at the column names)_
- * have an aminoacid change _(look at the data from the first column)_
+ * are from the ``CDR1`` region _(look at the column names and reformat)_
+ * have an aminoacid change _(look at the data from the first column and reformat)_
  * have at least one count in any of the samples
 
 so it looks like:
