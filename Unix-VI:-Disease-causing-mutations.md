@@ -45,13 +45,15 @@ Sometimes we have a lot of samples to process in the same way. In this cases, we
 
 Create filtered files for the other  samples (``S2``, ``S3``, ``S4`` and ``S5``) using a *for-loop*. 
 
+**Q4. What is your command line?**
+
 It is common to share this lists among your peers. So let's practice to pack and compress the files you have created:
 
 ```
 tar -cvzf SNP_pass_homozygous.tar.gz  *pass.homozygous.vcf 
 ```
 
-**Q4. How many confident homozygous SNPs in chr14 are found in all samples?**
+**Q5. How many confident homozygous SNPs in chr14 are found in all samples?**
 
 Keep working with ``S1.vcf``. A common next step is to annotate our candidate SNPs to give priority to those
 SNPs in coding regions, specially those which nucleotide changes make an  impact the aminoacid
@@ -82,7 +84,7 @@ Several files will be created, for this excercise focus on the one with
 extension ``annovar.hg19_multianno.txt``. Have a look at the file, if you need more
 info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
 
-**Q5. What are the top most mutated genes in ``S1`` that harbour aminoacid changes?**
+**Q6. What are the top most mutated genes in ``S1`` that harbour aminoacid changes?**
 
 ***
 ### Next: [Unix VII: Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VII:-Attempt-of-murder%3F) 
