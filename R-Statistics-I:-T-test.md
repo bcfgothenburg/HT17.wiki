@@ -16,7 +16,7 @@ _versicolor_.
 We can look at the distributions of the length in the two groups in the density plot below. We see that
 there seems to be a difference in both the mean and the variance. 
 
-
+![Density plot](https://github.com/bcfgothenburg/HT17/blob/master/Rplot.png)
 
 You don’t need to do the density plot, but if you like to try the code is here:
 
