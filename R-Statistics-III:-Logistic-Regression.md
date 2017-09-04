@@ -1,4 +1,4 @@
-![Iris Scatterplot](https://github.com/bcfgothenburg/HT17/blob/master/Rplot01.png)
+
 
 
 ***
