@@ -5,8 +5,8 @@ First we need to create a design matrix. We will only compare the _absent_ and _
 1. Use the model.matrix() function to create a design matrix with two groups, giving it the _estrogen_ vector from the _target_. Start with the example code below and fill in the correct group vector. Then change its column names to _Absent_ and _Present_:
 
    ```
-   design <- model.matrix(~ 0 + ……………………)
-   colnames(design) <- c(……………………………………)
+   design <- model.matrix(~ 0 + . . . )
+   colnames(design) <- c(. . .)
    ```
 
 2. Fit the linear models with the `lmFit()` functions using your normalized data and the design matrix as input. Save the result in a variable.
