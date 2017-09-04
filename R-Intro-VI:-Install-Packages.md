@@ -11,4 +11,4 @@
 *	We will not use the `limma` package until next week, but you can use the `help()` function or `?` to read an introduction about the package. 
 
 ***
-### Previous: [Plotting](https://github.com/bcfgothenburg/HT17/wiki/Plotting) 
+### Previous: [Plotting](https://github.com/bcfgothenburg/HT17/wiki/R-Intro-V:-Plotting) 
