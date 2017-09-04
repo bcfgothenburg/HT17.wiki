@@ -5,5 +5,5 @@
 
 
 ***
-### Next: [Data Frames](https://github.com/bcfgothenburg/HT17/wiki/R-Intro-III:-Data-Frames)  
-### Previous: [Getting Started](https://github.com/bcfgothenburg/HT17/wiki/R-Intro-I:-Getting-Started)  
+### Next: [Data-analysis](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-V:-Data-analysis)  
+### Previous: [Quality-control](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-III:-Quality-control)  
