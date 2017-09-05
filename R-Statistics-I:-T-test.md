@@ -9,8 +9,8 @@ _versicolor_.
 2. Pick out the sepal lengths from _setosa_ and _versicolor_ and store them in two variables:
 
    ```
-   g1<-iris$Sepal.Length[iris$Species=="setosa"]
-   g2<-iris$Sepal.Length[iris$Species=="versicolor"]
+   g1 <- iris$Sepal.Length[iris$Species=="setosa"]
+   g2 <- iris$Sepal.Length[iris$Species=="versicolor"]
    ```
 
 We can look at the distributions of the length in the two groups in the density plot below. We see that
