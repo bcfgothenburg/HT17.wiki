@@ -6,3 +6,6 @@ The dataset is publicly available from GEO Repository https://www.ncbi.nlm.nih.g
 We have prepared a zip file with the idat files and a target file.
 You can download the data files 
 [here](https://gubox.box.com/s/5zd41gcvkjbhifbcb0gaovl3qznhz8l0).
+
+***
+### Next: [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-II:-Packages)  
