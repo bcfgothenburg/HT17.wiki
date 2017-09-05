@@ -13,8 +13,8 @@ We will now use the same school data set as we saw in the lecture.
 14.	Compute the odds ratios and confidence intervals for all significant predictors. You can use the same code as in the lecture, but you let the effect and standard error variables become vectors of the estimates for all significant predictors:
 
     ```
-    b<-sfit$coefficients[2:6,1]
-    se<-sfit$coefficients[2:6,2]
+    b <- sfit$coefficients[2:6,1]
+    se <- sfit$coefficients[2:6,2]
     ```
 
 
