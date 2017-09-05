@@ -6,7 +6,7 @@ You find them on Bioconductor.
 source("http://rnbeads.mpi-inf.mpg.de/install.R")
 ```
 
-The others are installed using `biocLite()`.
+The others are installed from Bioconductor using `biocLite()`.
 
 ***
 ### Next: [Read Data](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-III:-Read-Data)  
