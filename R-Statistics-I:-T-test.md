@@ -1,4 +1,4 @@
-Use the build in data set iris. Type `help(iris)` in the R console to get information about the data
+Use the built in data set iris. Type `help(iris)` in the R console to get information about the data
 set.
 
 We want to know if there is a difference in mean sepal length between the species _setosa_ and
@@ -26,11 +26,11 @@ points(density(g2),type="l",col="red")
 legend(7,1,c("setosa","versicolor"),col=c("blue","red"),lty=c(1,1))
 ```
 
-3. If we don’t know how to do a density plot we can instead check a few things to make sure that a t-test is appropriate.
+3. If we don’t know how to do a density plot we can instead check a few things to make sure that a t-test is appropriate.\
     a. Do a histogram of each group using the `hist()` function, to check that the length
-seems to follow a normal distribution
+seems to follow a normal distribution\
     b. Calculate the mean lengths of both groups using the `mean()` function and compare
-them.
+them.\
     c. Calculate the variance using the `var()` function and compare them
 
 4. Use the `t.test()` function to do a two-sample, two-sided t-test where you test if there is a
