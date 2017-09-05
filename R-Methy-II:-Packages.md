@@ -2,7 +2,12 @@ For this exercise, install the packages `minfi`, `ChAMP` and `RnBeads`.
 You find them on Bioconductor.
 `RnBeads` can be installed with the following command:
 
+```r
+source("http://rnbeads.mpi-inf.mpg.de/install.R")
+```
+
+The others are installed using `biocLite()`.
 
 ***
-### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-III:-Quality-control)  
-### Previous: [Intro](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-I:-Install-and-load-packages)
+### Next: [Read Data](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-III:-Read-Data)  
+### Previous: [Intro](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-I:-Intro)
