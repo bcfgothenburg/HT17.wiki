@@ -13,5 +13,5 @@ You will probably notice that the histograms shows something that doesn’t look
 
 
 ***
-### Next: [T-test](https://github.com/bcfgothenburg/HT17/wiki/R-Statistics-I:-T-test)  
-### Previous: [Logistic Regression](https://github.com/bcfgothenburg/HT17/wiki/R-Statistics-III:-Logistic-Regression)  
+### Next:   [Logistic Regression](https://github.com/bcfgothenburg/HT17/wiki/R-Statistics-III:-Logistic-Regression)
+### Previous:  [T-test](https://github.com/bcfgothenburg/HT17/wiki/R-Statistics-I:-T-test) 
