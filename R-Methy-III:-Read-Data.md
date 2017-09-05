@@ -10,3 +10,7 @@ Now we will read the sample sheet and the IDAT files from the directory containi
 - then read in the IDAT files using the function `read.metharray.exp()`
 
 Take a look at the object containing the methylation data.
+
+***
+### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-III:-Quality-control)  
+### Previous: [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-II:-Packages)
