@@ -1,5 +1,5 @@
   * [Intro](https://github.com/bcfgothenburg/HT17/wiki/Introduction-to-R-and-Bioconductor) 
-  * [Packages](https://github.com/bcfgothenburg/HT17/wiki/Introduction-to-statistics) 
+  * [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-II:-Packages) 
   * [Reading Data](https://github.com/bcfgothenburg/HT17/wiki/Expression-analysis) 
   * [QC and Normalization](https://github.com/bcfgothenburg/HT17/wiki/GWAS) 
   * [Statistical analysis](https://github.com/bcfgothenburg/HT17/wiki/Methylation-analysis) 
