@@ -21,7 +21,7 @@ there seems to be a difference in both the mean and the variance.
 You don’t need to do the density plot, but if you like to try the code is here:
 
 ```
-plot(density(g1),type="l", col="blue",xlim=c(3,8),main="")
+plot(density(g1),type="l",col="blue",xlim=c(3,8),main="")
 points(density(g2),type="l",col="red")
 legend(7,1,c("setosa","versicolor"),col=c("blue","red"),lty=c(1,1))
 ```
