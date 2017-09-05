@@ -9,7 +9,7 @@ You will probably notice that the histograms shows something that doesn’t look
 
 8.	Use the `lm()` function to do a linear regression. Use _Sepal Length_ as response variable and _Petal Length_ as predictor. Save the regression in a variable and look at the results using the `summary()` function.
 
-9.	Now, do the same regression again, but include _Speices_ as covariate (predictor). Compare the effects (i.e. the slopes) for _Petal Length_ in both models. In the second model the effect is smaller. That is because a lot of the _Sepal Length_ is described by the _Species_. 
+9.	Now, do the same regression again, but include _Species_ as covariate (predictor). Compare the effects (i.e. the slopes) for _Petal Length_ in both models. In the second model the effect is smaller. That is because a lot of the _Sepal Length_ is described by the _Species_. 
 
 
 ***
