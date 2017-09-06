@@ -4,6 +4,10 @@ _Course: HT17 Unix with applications to next generation sequencing data (SC00025
 
 **Here we will compare two ways of generating expression gene levels from RNAseq data. For this exercise you need to know that the sequencing was _paired-end_ and _directional_. The organism is _Drosophila melanogaster_, the fruit fly.**
 
+***
+![Alignment ](https://github.com/bcfgothenburg/HT17/blob/master/Alignment.PNG)
+***
+
 Copy ``Fly_R1.fastq`` and ``Fly_2.fastq`` from ``/home/marcela/unix/files``, if you don't have them already.
 
 First, we need to map our reads to the fly genome. [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) is one of many mappers that can be used to align sequencing reads to long reference sequences. If you type ``bowtie2`` you will get a pretty big list of different parameters!. 
