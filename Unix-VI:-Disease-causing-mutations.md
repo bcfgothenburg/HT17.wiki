@@ -4,6 +4,9 @@ _Course: HT17 Unix with applications to next generation sequencing data (SC00025
 
 **In this exercise, we will prioritize possible disease causing mutations**
 
+***
+![SNP](https://github.com/bcfgothenburg/HT17/blob/master/snp.PNG)
+***
 Copy ``Samples.vcf.tar.gz`` from ``/home/marcela/unix/files`` and *untar* it. You will get five VCF files. [Here](https://en.wikipedia.org/wiki/Variant_Call_Format) is a quick reference to the VCF format.
 
 Inspect the ``S1.vcf`` file and answer: 
