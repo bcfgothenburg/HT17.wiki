@@ -5,9 +5,9 @@
 Some exercises for the course:
 
   * [Connecting to the server](https://github.com/bcfgothenburg/HT17/wiki/Unix-I:-Connecting-to-the-server) 
-  * [Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) 
-  * [Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
-  * [NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
+  * [Some basic commands](https://github.com/bcfgothenburg/HT17/wiki/Unix-II:-Some-basic-commands) (Tuesday 7th)
+  * [Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) (Wednesday 13th)
+  * [NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) (Friday 15th from here down)
   * [Comparing two quantification methods](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Comparing-two-quantification-methods)
   * [Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Disease-causing-mutations) 
   * [Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Attempt-of-murder%3F) 
