@@ -10,3 +10,9 @@ In order to perform a QC with minfi data, you first need to convert the red and 
 - Use the function `getQC()` to perform QC on `myMinfiPP`. Plot the QC using plotQC().
 - Use densityPlot() and densityBeanPlot() to illustrate the distribution of beta-values. Remember to use the option sampGroups = phenoData$Sample_Group to color the plots according to the two groups.
 
+### Questions
+
+Perform QC analysis and present the following results:
+
+4. A QC plot and an MDS plot
+5. A density plot of Beta values
