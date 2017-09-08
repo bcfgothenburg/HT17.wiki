@@ -11,6 +11,15 @@ Now we will read the sample sheet and the IDAT files from the directory containi
 
 Take a look at the object containing the methylation data.
 
+### Questions:
+
+Study the output properties of your objects and answer the following questions:
+
+1. *Which methylation array do these files come from?*
+2. *What type of R object do you have?*
+3. *How many markers (features) are available in the data?*
+ 
+
 ***
 ### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-IV:-QC-and-Normalization)  
 ### Previous: [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-II:-Packages)
