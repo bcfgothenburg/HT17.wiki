@@ -26,3 +26,8 @@ between the two groups.
 
 9.  *How many DMR's did you find?*
 10. *How many of the DMR's are on chromosome 6?*
+
+
+***
+### Next: [ChAMP](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VII:-ChAMP)  
+### Previous: [Normalization](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-V:-Normalization)
