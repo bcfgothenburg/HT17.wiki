@@ -1,6 +1,6 @@
 # Read the files into R
 
-Use the functions in *minfi* for reading the idat files into R.
+Use the functions in **minfi** for reading the idat files into R.
 
 I suggest you start by storing the path to the data folder in a variable called `dataDir`.
 
