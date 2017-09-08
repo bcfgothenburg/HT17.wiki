@@ -18,11 +18,11 @@ detect how many cores your computer has, type `detectCores()`.
 
 To do the full analysis will take several hours, so do the analysis step by step:
 
-- load the data using champ.load()
-- Perform QC with champ.QC()
-- normalize the data using champ.norm( , cores= ), use several cores if your computer allows it.
-- perform a SVD analysis champ.SVD(beta=myNorm,pd=myLoad$pd)
-- if needed, perform a batch effect correction using champ.runCombat()
+- load the data using `champ.load()`
+- Perform QC with `champ.QC()`
+- normalize the data using `champ.norm( , cores= )`, use several cores if your computer allows it.
+- perform a SVD analysis `champ.SVD(beta=myNorm,pd=myLoad$pd)`
+- if needed, perform a batch effect correction using `champ.runCombat()`
     - this one takes very long time som you might want to skip it for now and do it some other time.
-- perform a single site analysis using champ.MVP()
-- Perform a regional analysis champ.DMR()
+- perform a single site analysis using `champ.MVP()`
+- Perform a regional analysis `champ.DMR()`
