@@ -7,3 +7,7 @@ The Minfi package has several possible normalization functions, depending on whi
 
 6. Minfi also has a function to check the gender of each sample, plotSex(). Apply this function to your QC object and compare the plot to your sample sheet. Hand in the plot and your conclusion of the comparison
 7. Which normalization method did you use with minfi?
+
+***
+### Next: [Analysis](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VI:-Analysis)  
+### Previous: [Quality Control](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-IV:-Quality-Control)
