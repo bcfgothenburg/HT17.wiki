@@ -16,3 +16,7 @@ Perform QC analysis and present the following results:
 
 4. A QC plot and an MDS plot
 5. A density plot of Beta values
+
+***
+### Next: [Normalization](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-IV:-QC-and-Normalization)  
+### Previous: [Read data](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-III:-Read-Data)
