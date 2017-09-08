@@ -12,5 +12,5 @@ Now we will read the sample sheet and the IDAT files from the directory containi
 Take a look at the object containing the methylation data.
 
 ***
-### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Expr-III:-Quality-control)  
+### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-IV:-QC-and-Normalization)  
 ### Previous: [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-II:-Packages)
