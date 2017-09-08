@@ -21,5 +21,5 @@ Study the output properties of your objects and answer the following questions:
  
 
 ***
-### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-IV:-QC-and-Normalization)  
+### Next: [Quality control](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-IV:-Quality-Control)  
 ### Previous: [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-II:-Packages)
