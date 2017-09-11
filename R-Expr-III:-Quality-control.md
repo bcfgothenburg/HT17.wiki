@@ -4,11 +4,11 @@ Your data is currently saved as an _AffyBatch_ object, which cannot be handled b
 
 You can access the expression values of your _ExpressionSet_ object using the `exprs()` function. The `boxplot()` function does not take an _ExpressionSet_ object as input since it expects a data frame or a matrix, but if you apply the `exprs()` function to your _ExpressionSet_ it works fine.
 
-2. Use the `boxplot()` function together with the `exprs()`function to create boxplots on your each of your two _ExpressionSet_ objects. Also use the _main_ argument to set suitable titles to the two plots. You can also try to do the same with data that is normalized but not background corrected, or the other way around. At the top of the plot window in R-Studio there is a button called _Export_ that you can use to save your plots. **The boxplots of both your data sets (with and without background correction and normalization) should be included in your report.**
+**2. Use the `boxplot()` function together with the `exprs()`function to create boxplots on your each of your two _ExpressionSet_ objects. Also use the _main_ argument to set suitable titles to the two plots. You can also try to do the same with data that is normalized but not background corrected, or the other way around. At the top of the plot window in R-Studio there is a button called _Export_ that you can use to save your plots. The boxplots of both your data sets (with and without background correction and normalization) should be included in your report.**
 
-3. Use the `plotMDS()`to create two MDS plots on the same data as for the boxplots. The `plotMDS()` function can read _ExpressionSet_ objects so you don't need to use the `exprs()` function here. **The two MDSplots should be included in your report.**
+**3. Use the `plotMDS()`to create two MDS plots on the same data as for the boxplots. The `plotMDS()` function can read _ExpressionSet_ objects so you don't need to use the `exprs()` function here. The two MDSplots should be included in your report.**
 
-4. **Write a comment in your report about the differences you can see before and after normalization and background correction.**
+**4. Write a comment in your report about the differences you can see before and after normalization and background correction.**
 
 
 
