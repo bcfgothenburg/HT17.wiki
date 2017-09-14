@@ -2,6 +2,10 @@ _Course: HT17 Unix with applications to next generation sequencing data (SC00025
 ***
 **In this exercise, we are going to inspect some NGS raw data to determine if the data is of good quality**
 
+***
+![Example of FastQC output](https://github.com/bcfgothenburg/HT17/blob/master/qc.PNG)
+***
+
 Copy ``Fly_R1.fastq.gz`` and ``Fly_2.fastq.gz`` from ``/home/marcela/unix/files``
 
 Have a look at the files.
@@ -54,8 +58,6 @@ Run ``fastQC`` on the filtered files and compare their quality to the quality of
 
 **Q5. What do you think about the quality of the data?**
 
-***
-![Example of FastQC output](https://github.com/bcfgothenburg/HT17/blob/master/qc.PNG)
 ***
 ### Next: [Unix V: Comparing two quantification methods](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Comparing-two-quantification-methods) 
 ### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
