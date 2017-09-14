@@ -9,8 +9,8 @@ Some exercises for the course:
   * [Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) (Wednesday 13th)
   * [NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) (Friday 15th from here down)
   * [Comparing two quantification methods](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Comparing-two-quantification-methods)
-  * [Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-V:-Disease-causing-mutations) 
-  * [Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Attempt-of-murder%3F) 
+  * [Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Disease-causing-mutations) 
+  * [Attempt of murder?](https://github.com/bcfgothenburg/HT17/wiki/Unix-VII:-Attempt-of-murder%3F) 
 
 
 These exercises will cover the following:
