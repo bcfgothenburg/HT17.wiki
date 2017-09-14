@@ -8,6 +8,8 @@ This exercise is OPTIONAL
 enough evidence to support an attempt of murder. The data and the whole story can be
 found in this [article](http://www.ncbi.nlm.nih.gov/pubmed/12388776). You will also practice how to install some software**
 
+![tree](https://github.com/bcfgothenburg/HT17/blob/master/tree.PNG)
+
 Copy the ``rt.fa`` file from ``/home/marcela/unix/files``, this contains HIV sequences from the RT gene (reverse
 transcriptase). Each sequence reflects the origin of the clone:
 
