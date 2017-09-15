@@ -30,7 +30,7 @@ samtools view -Sb --threads 8 Fly.sam | samtools sort -o Fly.sort.bam - --thread
 
 **Q3. What does this cmd line mean?**
 
-Now we need to count how many reads lie within each gene, so we quantify their expression level. There are of course, several ways of counting these reads, so let's compare approach A vs approach B.
+Now we need to count how many reads lie within each gene, so we can quantify their expression level. There are of course, several ways/algorithms that count the number of reads mapped to a specific gene. For this exercise we provide you with the output files (counts) from two different counting approaches: ``A`` and ``B``. How these algorithms work is out of the scope of this course, but ask if you want to know more!.
 
 Copy the output file from the two approaches: ``Fly_A.counts`` and ``Fly_B.counts`` from ``/home/marcela/unix/files/`` and inspect them.
 
