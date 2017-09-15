@@ -6,12 +6,12 @@ _Course: HT17 Unix with applications to next generation sequencing data (SC00025
 ![Example of FastQC output](https://github.com/bcfgothenburg/HT17/blob/master/qc.PNG)
 ***
 
-Copy ``Fly_R1.fastq`` and ``Fly_2.fastq`` from ``/home/marcela/unix/files``
+Copy ``Fly_R1.fastq.gz`` and ``Fly_2.fastq.gz`` from ``/home/marcela/unix/files``
 
 Have a look at the files.
 
 As a quick reminder, fastq files look like this (a more thorough description [here](https://en.wikipedia.org/wiki/FASTQ_format)).
-
+https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality
         @ERR030882.1 HWI-BRUNOP16X_0001:3:1:3055:1085#0/1
         NNTCAAGTTTCCGTTTTAAACACCTCTTCCTGTGTGGCTCGCTTGTTTTC
         +
