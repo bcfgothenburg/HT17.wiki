@@ -16,7 +16,7 @@ First, we need to map our reads to the fly genome. [Bowtie2](http://bowtie-bio.s
 
 ### Please don't run! Since it can take a long time! 
 
-Instead, copy the alignment file ``Fly.sam`` from ``/home/marcela/unix/files/``.
+Instead, copy the alignment file ``Fly.sam.gz`` from ``/home/marcela/unix/files/``.
 
 The ``SAM`` format harbors information on where and how each read is mapped in relation to the genome. [Here](https://genome.sph.umich.edu/wiki/SAM) is more complete explanation of the SAM format. Have look at it!
 
