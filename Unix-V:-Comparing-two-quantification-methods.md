@@ -12,7 +12,7 @@ Copy ``Fly_R1.fastq.gz`` and ``Fly_2.fastq.gz`` from ``/home/marcela/unix/files`
 
 First, we need to map our reads to the fly genome. [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) is one of many mappers that can be used to align sequencing reads to long reference sequences. If you type ``bowtie2`` you will get a pretty big list of different parameters!. 
 
-**Q1. What would be a minimum command line to run bowtie2 using ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` as input read files?**
+**Q1. What would be a minimum command line to run bowtie2 using ``Fly_R1.fastq.gz`` and ``Fly_R2.fastq.gz`` as input read files? You can use ``Bowtie2Index/genome`` as the Index filename prefix **
 
 ### Please don't run! Since it can take a long time! 
 
