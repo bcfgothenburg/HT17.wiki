@@ -1,14 +1,12 @@
 # Quality control
-We will try to look at the ped-file by reading part of it in to R. Since it contains two columns per SNP (for very many SNPs) plus some individual information, it is heavy for the computer to open the file as it is. 
-1. Start R and set your working directory to the folder where you stored the HapMap data.
-2. Read in the 10 first rows to R:\
-ped<-read.table("gwas-data.ped", nrow=10)\
-This might take a few minutes. 
-3. Print the first 10 columns of the data in the console so you can take a look at them. 
+We will try to look at the ped-file by reading part of it in to R. Since it contains two columns per SNP (for very many SNPs) plus some individual information, it is heavy for the computer to open the file as it is. So we use PLINK to extract a small part of it.
+1. Run:\
+plink --file gwas-data --chr 1 --from-bp 3696000 --to-bp 3697000 --recode --out tmp
+2. Open the tmp.ped and the tmp.map file in a text editor of your choice (NOT Word...) or Excel, and have a look.
 
-The first 6 columns contains information about the individual and the following columns are alleles for the SNPs.  They are coded as 1 or 2 which corresponds to the two possible alleles for the specific SNP. This training data set doesn’t contain information about which allele that corresponds which number. And we actually don’t need it here. In real data you would either have a list that can translate numbers to letters or it would be coded as letters in the ped file. When analyzing real data you are of course interested in knowing which allele is causing the risk for disease to increase. 
+The first 6 columns of tmp.ped contains information about the individual and the following columns are alleles for the SNPs. 
 
-The ped file you downloaded is quite large. To be able to work a bit faster with it we can transform it into a binary file. Then it is no longer possible to open and look at it, but the future calculations will run much faster. 
+The actual ped file you downloaded is quite large. To be able to work a bit faster with it we can transform it into a binary file. Then it is no longer possible to open and look at it, but the future calculations will run much faster. 
 
 At the same time we will include some quality control (QC) steps so that we have clean, high quality data to work with. In the QC we will filter out 
 *	SNPs with more than 10% missing genotypes 
@@ -21,7 +19,7 @@ To do this we will use the following commands (all at the same time):
 *	--mind 0.1 will filter out individuals with more than 10% missing genotypes
 *	--geno 0.1 will filter out SNPs with 10% missing genotypes
 *	--hwe 0.001 will do a Hardy Weinberg Equilibrium test and filter out SNPs with p ≤0.001 
-*	--make-bed creates a binary (.bed) file
+*	--make-bed creates a binary (.bed) file (and a .bim with SNP info, and a .fam with sample info)
 *	--out followed by the name of the output data will print the new filtered binary data into a file.
 
 
