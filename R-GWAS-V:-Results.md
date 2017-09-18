@@ -52,10 +52,12 @@ Right now the SNPs are sorted in alphabetic order. This was done by the merge() 
 For this we are going to use the function order(). This function takes a vector and returns a numerical vector with the order of the first vector. Note that it doesn’t sort the input vector.
 
 ### Disease Trait GWAS Results
-13.	Find out the order of the p-values in the dismerge data frame by giving dismerge$P as argument to the order()function. Store the order in a vector called disord. 
+13.	Find out the order of the p-values in the dismerge data frame by giving dismerge$P as argument to the order() function. Store the order in a vector called _disord_. 
 14.	Reorder the rows in your results using the disord vector.
 15.	You can use the same technique to reorder the columns of your result data frame so that they match the order that your final reported table should have. In this case you have to define the order vector yourself. 
+
 In your results there are some SNPs that have Beta or OR equal to NA. This happens when there is no variation (or very little variation) in the genotypes in the population. The same SNPs will also have SE and P equal to NA. SNPs without variation is of no interest to us so we will filter them out. One way is to remove all SNPs with MAF=0 but this will leave a few SNPs with very low MAF but still no result. Instead we can check that the reason for that we don’t have a result is really due to small variations. 
+
 16.	The following code will produce a summary of the MAF for SNPs where the Odds Ratio is NA. If the maximum value of these MAF is still very low we can exclude all SNPs where the result is NA:\
 summary(disresults$MAF[is.na(disresults$OR)])\
 Hopefully you can conclude that the reason for a NA result is low variance in the genotypes. To find the rows with NA-results we can use a combination of two functions: is.na() and which(). The is.na() function takes a numerical vector and returns a boolean vector with TRUE on the positions where the input vector had NA and FALSE on all other positions. The which() function takes a boolean vector and returns the positions for TRUE as numbers. If we use them together we can get the row numbers where we have NA results:\
