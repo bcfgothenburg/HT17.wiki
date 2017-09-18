@@ -26,7 +26,7 @@ Your info data frame should now have five columns: SNP, A1, A2, MAF and N.
 5.	Read the PLINK results from the disease trait association analysis and store it in a data frame called _dis_.
 6.	The results from PLINK contains a bit more information than we need for the final result table. Remove the columns you don’t need: A1 and A2 (since they are included in the info data frame) F_A, F_U and CHISQ.
 
-We are now going to merge the results with the SNP information using the merge()function. This function takes a lot of arguments. If you look at the help file you will see them all. We are going to use 
+We are now going to merge the results with the SNP information using the merge() function. This function takes a lot of arguments. If you look at the help file you will see them all. We are going to use 
 *	x= Your result data frame
 *	y= Your SNP information data frame
 *	by.x= The ID column name (written within citation marks) in your result data frame, i.e the SNP column. 
@@ -45,6 +45,33 @@ Now we will do the same for the quantitative trait GWAS
 11.	Merge the quant results with the SNP information to a quantmerge data frame
 12.	Check that you have all you need for the final table.
 
+## Sort and clean results
+
+Right now the SNPs are sorted in alphabetic order. This was done by the merge() function. Before they were sorted by position. Nothing of this is really relevant for us when we want to know which SNPs are the most significant. Instead we want to sort the results based on the p-value and put the SNP with the smallest p-value in the top.
+
+For this we are going to use the function order(). This function takes a vector and returns a numerical vector with the order of the first vector. Note that it doesn’t sort the input vector.
+
+### Disease Trait GWAS Results
+13.	Find out the order of the p-values in the dismerge data frame by giving dismerge$P as argument to the order()function. Store the order in a vector called disord. 
+14.	Reorder the rows in your results using the disord vector.
+15.	You can use the same technique to reorder the columns of your result data frame so that they match the order that your final reported table should have. In this case you have to define the order vector yourself. 
+In your results there are some SNPs that have Beta or OR equal to NA. This happens when there is no variation (or very little variation) in the genotypes in the population. The same SNPs will also have SE and P equal to NA. SNPs without variation is of no interest to us so we will filter them out. One way is to remove all SNPs with MAF=0 but this will leave a few SNPs with very low MAF but still no result. Instead we can check that the reason for that we don’t have a result is really due to small variations. 
+16.	The following code will produce a summary of the MAF for SNPs where the Odds Ratio is NA. If the maximum value of these MAF is still very low we can exclude all SNPs where the result is NA:\
+summary(disresults$MAF[is.na(disresults$OR)])\
+Hopefully you can conclude that the reason for a NA result is low variance in the genotypes. To find the rows with NA-results we can use a combination of two functions: is.na() and which(). The is.na() function takes a numerical vector and returns a boolean vector with TRUE on the positions where the input vector had NA and FALSE on all other positions. The which() function takes a boolean vector and returns the positions for TRUE as numbers. If we use them together we can get the row numbers where we have NA results:\
+ix<-which(is.na(disresults$OR))
+
+17.	Find the row numbers where OR=NA and remove the corresponding rows from the data frame.
+18.	When you are pleased with the result data frame, export the 10 top rows (i.e the 10 most significant SNPs and their results) to a file and save it for the report.
+  
+### Quantitative Trait GWAS Results
+
+Now we will do the same for the quantitative GWAS results.
+
+19.	Sort your quantmerge data frame with the smallest p-value on top using the order()function.
+20.	Order the columns so they match the final table.
+21.	Check the MAF for SNPs with NA result and remove the SNPs without result from the result data frame.
+22.	Export the top 10 SNP results to a file and save for the report.
 
 
 ***
