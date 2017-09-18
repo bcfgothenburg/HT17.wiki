@@ -19,9 +19,9 @@ The --pheno command tells PLINK which _file_ contains the phenotype (in our case
 
 The --pheno-name tells PLINK what _column_ in that file contains the phenotype (in our case c).
 
-There are also commands for adding covariates to the model, --covar and --covar-name.
+There are also commands for adding covariates to the model, --covar and --covar-name that works similarly to the --pheno, --pheno-name, but we wont bother with this.
 
-10.	Run PLINK with the following command to do an association analysis on the disease trait:
+Now, run PLINK with the following command to do an association analysis on the disease trait:
 
 plink --bfile gwas-data.clean --assoc --pheno covs.txt --pheno-name c --out diseasetrait
 
