@@ -2,7 +2,7 @@
 We will try to look at the ped-file by reading part of it in to R. Since it contains two columns per SNP (for very many SNPs) plus some individual information, it is heavy for the computer to open the file as it is. So we use PLINK to extract a small part of it.
 1. Run:\
 plink --file gwas-data --chr 1 --from-bp 3696000 --to-bp 3697000 --recode --out tmp
-2. Open the tmp.ped and the tmp.map file in a text editor of your choice (NOT Word...) or Excel, and have a look.
+2. Open the tmp.ped and the tmp.map file in a text editor of your choice (not Word...) or Excel, and have a look.
 
 The first 6 columns of tmp.ped contains information about the individual and the following columns are alleles for the SNPs. 
 
