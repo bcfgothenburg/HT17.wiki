@@ -2,7 +2,7 @@ This is a lab in Genome Wide Association Analysis. As part of the examination yo
 
 The report could be written in Word or a similar program and should contain plots and replies to the questions. You don't need to include your code.
 
-When you are done, upload your report to the GUL course page under the _Expression Analysis Assignment_.
+When you are done, upload your report to the GUL course page under the _GWAS Assignment_.
 
 Good Luck!
 
