@@ -1,3 +1,6 @@
+# GWAS Results
+
+Now we will use the two result files and the frequency file (gwas-data.clean.frq) to investigate the results and visualize them.
 
 
 
