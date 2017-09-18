@@ -2,6 +2,26 @@
 
 Now we will use the two result files and the frequency file (gwas-data.clean.frq) to investigate the results and visualize them.
 
+To pass this part of the course you should for both GWASes present 
+
+a)	A table with the top 10 SNPs with the following columns:
+1. SNP - Name of SNP
+2. Chr - Chromosome
+3. Pos - Position 
+4. A1 - Minor allele 
+5. A2 - Major allele 
+6. MAF - Minor allele frequency
+7. BETA, OR - Effect or OR (depending on phenotype) 
+8. SE - Standard Error of the effect, for the quantitative trait 
+9. P - P-value
+10. N - Number of individuals
+
+b)	A manhattan plot\
+c)	A qq-plot\
+d)	A short summary of what you have found: Were there any significant results? Are the results the same in both analyses and what do you think is the reason for that? 
+Put this together in one document (word, powerpoint or similar) so it is easy to read.
+
+
 ## Merge results with marker information.
 
 For this part you need the files diseasetrait.assoc, quanttrait.qassoc and gwas-data.clean.frq files.
