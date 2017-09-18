@@ -8,8 +8,8 @@ We will do two different plots: Manhattan plot and QQ plot. For this we will use
 OBS: If it takes a long time for R to produce the plots. You may consider only plotting SNPs with P-value lower than a threshold, 0.1 say. This will reduce the plotting time considerably, and still show us the interesting parts.
 
 23.	Install and load the qqman package.
-24.	Create one QQ plot for each analysis by giving the qq() function the p-value column from your results as argument. Export the plots to files that you can paste in to your report. 
-25.	Create one manhattan plot for each analysis using the manhattan() function. Export the plots to files that you can paste in to your report.
+24.	Create one QQ plot for each analysis by giving the qq() function the p-value column from your results as argument. **Export the plots to files that you can paste in to your report.** 
+25.	Create one manhattan plot for each analysis using the manhattan() function. **Export the plots to files that you can paste in to your report.**
 
 
 ***
