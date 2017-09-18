@@ -1,5 +1,5 @@
 # Downloads
-1. Go to http://pngu.mgh.harvard.edu/~purcell/plink/download.shtml and download PLINK. It is an executable file so you don’t need to install it.
+1. Go to https://www.cog-genomics.org/plink2 and download PLINK. It is an executable file so you don’t need to install it.
 2. Get a copy of the dataset _gwas-data.ped_, _gwas-data.map_ and _covs.txt_ from the USB stick provided.
 
 The example data includes SNP data from 168 individuals. There are about 730000 SNPs. 
@@ -23,8 +23,8 @@ The gwas-data.ped stores all the genotypes (this file is big so don’t try to o
 6. Phenotype
 7. Genotypes in the following columns (2 columns per SNP)
 
-The pop.phe stores an alternative dichotomous phenotype (a disease trait)
-qt.phe stores an alternative continuous phenotype (a quantitative trait)
+The covs.txt stores two alternative phenotypes. A disease trait _c1_ and a continuous trait _p1_ and an aditional
+
 
 
 
