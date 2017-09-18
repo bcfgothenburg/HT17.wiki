@@ -1,6 +1,6 @@
 # Downloads
 1. Go to https://www.cog-genomics.org/plink2 and download PLINK. It is an executable file so you don’t need to install it.
-2. Get a copy of the dataset _gwas-data.ped_, _gwas-data.map_ and _covs.txt_ from the USB stick provided.
+2. Get a copy of the dataset _gwas-data.ped_, _gwas-data.map_ and _covs.txt_ from the USB stick provided. Alternatively, get the bed/bim/fam files, they are smaller and contain the same information but in binary format. You can use PLINK to recode the binary files to the ped/map format later using the --recode command.
 
 The example data includes SNP data from 168 individuals. There are about 730000 SNPs. 
 
@@ -23,8 +23,15 @@ The gwas-data.ped stores all the genotypes (this file is big so don’t try to o
 6. Phenotype
 7. Genotypes in the following columns (2 columns per SNP)
 
-The covs.txt stores two alternative phenotypes. A disease trait _c1_ and a continuous trait _p1_ and an aditional
+The covs.txt stores two alternative phenotypes. A disease (categorical) trait _c_ and a continuous (quantative) trait _q_ and some covariates (sex, age and bmi).
 
+To make the rest of the lab a bit easier to work with you can copy the executable plink file into the folder where you store your data.
+
+If you chose to copy the bed/bim/fam files from the USB you can get the ped/map files by running the command:
+
+plink --bfile gwas-data --recode --out gwas-data
+
+at the command line.
 
 
 
