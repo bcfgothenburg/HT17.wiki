@@ -2,7 +2,7 @@
 
 Now we will use the two result files and the frequency file (gwas-data.clean.frq) to investigate the results and visualize them.
 
-To pass this part of the course you should for both GWASes present 
+**To pass this part of the course you should for both GWASes present:**
 
 a)	A table with the top 10 SNPs with the following columns:
 1. SNP - Name of SNP
@@ -84,7 +84,7 @@ Hopefully you can conclude that the reason for a NA result is low variance in th
 ix<-which(is.na(disresults$OR))
 
 17.	Find the row numbers where OR=NA and remove the corresponding rows from the data frame.
-18.	When you are pleased with the result data frame, export the 10 top rows (i.e the 10 most significant SNPs and their results) to a file and save it for the report.
+18.	**When you are pleased with the result data frame, export the 10 top rows (i.e the 10 most significant SNPs and their results) to a file and save it for the report.**
   
 ### Quantitative Trait GWAS Results
 
@@ -93,7 +93,7 @@ Now we will do the same for the quantitative GWAS results.
 19.	Sort your quantmerge data frame with the smallest p-value on top using the order()function.
 20.	Order the columns so they match the final table.
 21.	Check the MAF for SNPs with NA result and remove the SNPs without result from the result data frame.
-22.	Export the top 10 SNP results to a file and save for the report.
+22.	**Export the top 10 SNP results to a file and save for the report.**
 
 
 ***
