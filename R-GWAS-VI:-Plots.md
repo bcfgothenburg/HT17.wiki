@@ -11,6 +11,8 @@ OBS: If it takes a long time for R to produce the plots. You may consider only p
 24.	Create one QQ plot for each analysis by giving the `qq()` function the p-value column from your results as argument. **Export the plots to files that you can paste in to your report.** 
 25.	Create one manhattan plot for each analysis using the `manhattan()` function. **Export the plots to files that you can paste in to your report.**
 
+If you have time you can try to do a regional association plot using this page:
+http://locuszoom.sph.umich.edu//
 
 ***
 ### Previous: [Results](https://github.com/bcfgothenburg/HT17/wiki/R-GWAS-V:-Results) 
