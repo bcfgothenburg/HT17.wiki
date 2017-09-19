@@ -29,7 +29,9 @@ To make the rest of the exercise a bit easier to work with you can copy the exec
 
 If you chose to copy the bed/bim/fam files from the USB you can get the ped/map files by running the command:
 
+```
 plink --bfile gwas-data --recode --out gwas-data
+```
 
 at the command line.
 
