@@ -17,7 +17,7 @@ Study the output properties of your objects and answer the following questions:
 
 1. *Which methylation array do these files come from?*
 2. *What type of R object do you have?*
-3. *How many markers (features) are available in the data?*
+3. *How many samples and how many markers (features) are available in the data?*
  
 
 ***
