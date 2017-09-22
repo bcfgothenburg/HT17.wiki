@@ -7,7 +7,7 @@ In order to perform a QC with minfi data, you first need to convert the red and 
 - Use the function `preprocessRaw()` to convert the red and green channels into a methylation signal, without using any normalization. Store your preprocessed data in the variable `myMinfiPP`.
 - use the function `phenoData <- pData( )` to extract sample information from your raw data.
 - rename the columns in `phenoData` containing information about gender and group to the names `gender` and `Sample_Group`.
-- Use the function `getQC()` to perform QC on `myMinfiPP`. Plot the QC using plotQC().
+- Use the function `minfiQC()` to perform QC on `myMinfiPP`. Plot the QC using plotQC().
 - Use `densityPlot()` and `densityBeanPlot()` to illustrate the distribution of beta-values. Remember to use the option sampGroups = phenoData$Sample_Group to color the plots according to the two groups.
 
 ### Questions
