@@ -1,11 +1,11 @@
-For this exercise, install the packages `minfi`, `ChAMP` and `RnBeads`. 
+For this exercise, install the packages `minfi` and `ChAMP`.
 You find them on Bioconductor.
-`RnBeads` can be installed with the following command:
+<!-- `RnBeads` can be installed with the following command:
 
 ```r
 source("http://rnbeads.mpi-inf.mpg.de/install.R")
 ```
-
+-->
 The others are installed from Bioconductor using `biocLite()`.
 
 The Minfi-package has a not so complete Vignette, but this course material fills those gaps: https://www.bioconductor.org/help/course-materials/2015/BioC2015/methylation450k.html
