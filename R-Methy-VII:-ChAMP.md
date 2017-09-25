@@ -26,3 +26,13 @@ To do the full analysis will take several hours, so do the analysis step by step
     - this one takes very long time som you might want to skip it for now and do it some other time.
 - perform a single site analysis using `champ.MVP()`
 - Perform a regional analysis `champ.DMR()`
+
+### Questions
+
+9.  *How many DMR's did you find?*
+10. *How many of the DMR's are on chromosome 6?*
+
+
+***
+### Next: [ChAMP extra](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VIII:-ChAMP2)  
+### Previous: [Analysis](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VI:-Analysis)
