@@ -5,6 +5,6 @@
   * [Normalization](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-V:-Normalization) 
   * [Statistical analysis](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VI:-Analysis) 
   * [ChAMP pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VII:-ChAMP)
-  * [ChAMP Part II](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VII:-ChAMP) 
+  * [ChAMP Part II](https://github.com/bcfgothenburg/HT17/wiki/R-Methy-VIII:-ChAMP2) 
 
 
