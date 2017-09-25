@@ -25,12 +25,16 @@ To do the full analysis will take several hours, so do the analysis step by step
 - if needed, perform a batch effect correction using `champ.runCombat()`
     - this one takes very long time som you might want to skip it for now and do it some other time.
 - perform a single site analysis using `champ.MVP()`
-- Perform a regional analysis `champ.DMR()`
+- Perform a regional analysis `champ.DMR(cores =   )`
 
 ### Questions
 
-9.  *How many DMR's did you find?*
-10. *How many of the DMR's are on chromosome 6?*
+11.  *How many probes are filtered based on detection p-value? How many probes remain after filtering?*
+12.  *Hand in QC-plots: MDS-plot, density plot and sample dendogram?*
+13.  *Which normalization method was used?*
+14.  *Hand in SVD-plot, is a batch correction needed for this data?*
+15.  *How many significant MVPs (with an adjusted p-value below 0.05) did you find?*
+16.  *How many significant DMRs did you find?*
 
 
 ***
