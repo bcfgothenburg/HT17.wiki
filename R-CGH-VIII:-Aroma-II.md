@@ -17,7 +17,7 @@ These steps can also be run with one single function `doCRMAv2()`.
 
 ***
 
-### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma-Pipeline)
-### Previous: [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy)
+### Next: [Aroma segmentation](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IX:-Aroma-III)
+### Previous: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma-Pipeline)
 
 
