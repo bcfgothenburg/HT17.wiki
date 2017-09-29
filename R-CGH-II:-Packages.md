@@ -1,6 +1,6 @@
 Start by installing the R packages  `DNAcopy`, `aCGH`, `GLAD` and `snapCGH`. 
 
-```{r, eval=FALSE}
+```r
 source("https://bioconductor.org/biocLite.R")
 biocLite("DNAcopy")
 biocLite("aCGH")
@@ -17,7 +17,7 @@ In order to use the package devtools you need to make sure you have a working de
 - *Mac:* Install Xcode from the Mac App Store.
 - *Linux:* Install a compiler and various development libraries (details vary across different flavors of Linux).
 
-```{r, eval=FALSE}
+```r
 biocLite("aroma.affymetrix")
 install.packages("devtools")
 library(devtools)
