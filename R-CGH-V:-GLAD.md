@@ -11,3 +11,8 @@ Here we continue with the same dataset. The `GLAD` package has a function, `as.p
     + Or if you add the parameter `Chromosome =   ` in the function you can plot the chromosomes one by one to identify the changes.
 
 3. Hand in your CGH profile plot and describe where you find gains and losses
+
+***
+### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma)
+### Previous: [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy)
+
