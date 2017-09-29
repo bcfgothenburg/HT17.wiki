@@ -9,13 +9,15 @@ biocLite("snapCGH")
 ```
 
 
-For the second part you will need the R package `aroma.affymetrix`, you can install this using:
+For the second part you will need the R package `aroma.affymetrix`.
 
 In order to use the package devtools you need to make sure you have a working development environment.
 
 - *Windows:* Install Rtools https://cran.r-project.org/bin/windows/Rtools/.
 - *Mac:* Install Xcode from the Mac App Store.
 - *Linux:* Install a compiler and various development libraries (details vary across different flavors of Linux).
+
+You can install these packages this using:
 
 ```r
 biocLite("aroma.affymetrix")
