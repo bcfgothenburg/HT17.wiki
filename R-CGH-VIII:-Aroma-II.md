@@ -13,3 +13,4 @@ These steps can also be run with one single function `doCRMAv2()`.
 - This will take 20-25 minutes. While you wait, get some coffee or tea or read through the Vignette CRMAv2 on the aroma website.
 
 4. Which files were created during the CRMAv2 analysis?
+
