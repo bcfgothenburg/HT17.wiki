@@ -1,3 +1,5 @@
+# Export Segmentation results
+
 - After performing the segmentation, you can export the segmentation results to a file:
 
 ```{r, eval=FALSE}
