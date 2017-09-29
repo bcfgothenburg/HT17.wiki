@@ -14,3 +14,18 @@ Next step is to perform illustrate the Copy Number Profiles for the tumors.
 ```{r, eval=FALSE}
 process(ce, verbose=verbose)
 ```
+
+
+- This takes about as long time as the  `doCRMAv2` analysis, to reduce the time you can do the analysis only for chromosomes 3 and 13, by adding the argument `chromosomes = c(3,13)` to the function.
+
+- This command may result in the following error message:
+
+```
+ERROR caught in onFit.CopyNumberSegmentationModel():
+<simpleError in png(..., type = "cairo"): unable to start device 'png'>
+```
+
+- don´t need to worry about this message, the analysis works anyway. 
+- Even before the analysis is finished you can start to see the results. Browse to the folder `reports\GEO2\ACC,ra,-XY,BPN,-XY,AVG,A+B,FLN,-XY,paired` and open the file  `ChromosomeExplorer.html` in a webbrowser.
+
+5. Hand in and compare the plots of chromosome 13 for the different samples.
