@@ -1,3 +1,4 @@
+#  Estimate Raw Copy Number
 
 The first step in the analysis is to calculate raw copy numbers from the data.
 For this you will use the [CRMA v2](http://www.aroma-project.org/vignettes/CRMAv2/) method.
