@@ -25,3 +25,9 @@ install.packages("devtools")
 library(devtools)
 install_github("HenrikBengtsson/sfit")
 ```
+
+***
+### Next: [Intro](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-I:-Intro)
+### Previous: [aCGH](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-III:-aCGH)
+
+
