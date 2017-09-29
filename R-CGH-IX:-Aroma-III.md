@@ -11,7 +11,7 @@ Next step is to perform illustrate the Copy Number Profiles for the tumors.
 `ce <- ChromosomeExplorer(sm)`
 - Then to fit the model for all chromosomes, run:
 
-```{r, eval=FALSE}
+```r
 process(ce, verbose=verbose)
 ```
 
@@ -29,3 +29,4 @@ ERROR caught in onFit.CopyNumberSegmentationModel():
 - Even before the analysis is finished you can start to see the results. Browse to the folder `reports\GEO2\ACC,ra,-XY,BPN,-XY,AVG,A+B,FLN,-XY,paired` and open the file  `ChromosomeExplorer.html` in a webbrowser.
 
 5. Hand in and compare the plots of chromosome 13 for the different samples.
+
