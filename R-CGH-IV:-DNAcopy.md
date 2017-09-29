@@ -23,3 +23,9 @@ dev.off()
     a. flat profiles
     b. segmental gains/losses
     c. whole chromosome gain/loss
+
+
+***
+### Next: [GLAD](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-V:-GLAD)
+### Previous: [aCGH](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-III:-aCGH)
+
