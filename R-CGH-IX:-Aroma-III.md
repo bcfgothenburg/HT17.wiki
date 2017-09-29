@@ -30,3 +30,9 @@ ERROR caught in onFit.CopyNumberSegmentationModel():
 
 5. Hand in and compare the plots of chromosome 13 for the different samples.
 
+
+***
+
+### Next: [Aroma Export Results](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-X:-Aroma4)
+### Previous: [Aroma Raw Copy Number](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VIII:-Aroma-II)
+
