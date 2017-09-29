@@ -4,7 +4,7 @@
   * [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy) 
   * [GLAD](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-V:-GLAD) 
   * [snapCGH](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VI:-snapCGH) 
-  * [ChAMP pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma)
-  * [ChAMP Part II](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VIII:-Aroma2) 
+  * [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma)
+  * [Aroma Part II](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VIII:-Aroma2) 
 
 
