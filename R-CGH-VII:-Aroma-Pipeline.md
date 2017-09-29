@@ -21,6 +21,7 @@ dir('aromaLab')
 
 ***
 
-### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma-Pipeline)
-### Previous: [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy)
+### Next: [Aroma Raw Copy Number](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VIII:-Aroma-II)
+### Previous: [GLAD](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-V:-GLAD)
+
 
