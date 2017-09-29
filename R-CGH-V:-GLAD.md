@@ -13,6 +13,6 @@ Here we continue with the same dataset. The `GLAD` package has a function, `as.p
 3. Hand in your CGH profile plot and describe where you find gains and losses
 
 ***
-### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma)
+### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma-Pipeline)
 ### Previous: [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy)
 
