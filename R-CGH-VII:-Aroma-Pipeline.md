@@ -18,3 +18,9 @@ dir('aromaLab')
 
 - load the package `aroma.affymetrix`
 <!-- - By default `aroma` runs in a single-core processing, but you can enable it to run in parallel by the following line:-->
+
+***
+
+### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma-Pipeline)
+### Previous: [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy)
+
