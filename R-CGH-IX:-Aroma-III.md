@@ -33,6 +33,6 @@ ERROR caught in onFit.CopyNumberSegmentationModel():
 
 ***
 
-### Next: [Aroma Export Results](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-X:-Aroma4)
+### Next: [Aroma Export Results](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-X:-Aroma-IV)
 ### Previous: [Aroma Raw Copy Number](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VIII:-Aroma-II)
 
