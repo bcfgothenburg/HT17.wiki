@@ -1,6 +1,6 @@
   * [Intro](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-I:-Intro) 
   * [Packages](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-II:-Packages) 
-  * [aCGH](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-III:-aCGH analysis from Preprocessed files) 
+  * [aCGH](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-III:-aCGH) 
   * [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy) 
   * [GLAD](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-V:-GLAD) 
   * [snapCGH](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VI:-snapCGH) 
