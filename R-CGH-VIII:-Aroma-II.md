@@ -14,3 +14,10 @@ These steps can also be run with one single function `doCRMAv2()`.
 
 4. Which files were created during the CRMAv2 analysis?
 
+
+***
+
+### Next: [Aroma pipeline](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-VII:-Aroma-Pipeline)
+### Previous: [DNAcopy](https://github.com/bcfgothenburg/HT17/wiki/R-CGH-IV:-DNAcopy)
+
+
