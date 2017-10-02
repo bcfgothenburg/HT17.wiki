@@ -23,7 +23,7 @@ The last thing to do is to find out exactly where the break on chromosome 3 is f
 - use the function filter to extract all segments on chromosome 3
 
 ```{r, eval=FALSE}
-df.chr3 <- filter(df, chromosome=3)
+df.chr3 <- filter(df, chromosome==3)
 ```
 
 - Then use the `filter` function again to extract only segments from sample GSM374564. Fill in the blank below to do the correct filtering.
