@@ -17,5 +17,11 @@ Our data involves sequencing data from different sequencing applications:
 * http://www.ebi.ac.uk/ena: ERR1523947, ERR1523948, ERR1523949
 * Other data courtesy of JBP and CJ
 
+## The server
+
+Connect to the server using MobaXterm (PC users) or your local Terminal (MACS users):
+
+    ssh -X your_account@rudy.biomedicine.gu.se
+
 ***
 ### Next: [QC II: Quality check](https://github.com/bcfgothenburg/VT17/wiki/QC-II:-Quality-check)
