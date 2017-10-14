@@ -72,7 +72,7 @@ Collect some metrics using **picard tools**.
 
 >Q. What are some differences between DNA and RNA mappers
 
-```
+
 
 
 ***
