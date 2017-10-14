@@ -24,4 +24,4 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
     ssh -X your_account@rudy.biomedicine.gu.se
 
 ***
-### Next: [QC II: Quality check](https://github.com/bcfgothenburg/VT17/wiki/QC-II:-Quality-check)
+### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT17/wiki/QC-II:-Quality-check)
