@@ -62,7 +62,7 @@ Generate the index files with the following cmd line (change the paths to your f
 ```
 mkdir Star
 STAR --runMode genomeGenerate --genomeDir Star --genomeFastaFiles chr21.fasta --sjdbGTFfile genes.chr21.gtf --sjdbOverhang 124
-``
+```
 
 Run the mapping using the GTF file with annotations. Several files will be created, the alignment metrics are stored in ``Log.final.out``. Besides, there are several flags within ``STAR`` that can help with the post processing of the alignment file (sort and index) on the fly. But you can also use ``picard`` for that, so you choose.
 
