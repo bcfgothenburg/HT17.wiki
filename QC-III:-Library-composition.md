@@ -34,13 +34,13 @@ Create a directory called ``db``, follow the following steps within that directo
 Now that we have all the data needed, we need to tell ``fastq_screen`` where it can find the indexes. Copy the ``fastq_screen.conf.example`` from ``/home/teacher3/doctos``. Have a look and modify the following:
 
 * Set the ``BOWTIE2`` line to ``/usr/local/bin/bowtie2``, uncomment the line
-* Set the ``THREADS 8`` line  to ```1``, though this make things quicker, we may overload the server!
-* Set the ``DATABASE Human`` to see ``links to db`` document in GUL
-* Set the ``DATABASE Mouse`` to see ``links to db`` document in GUL
-* Set the ``DATABASE PhiX`` to ``/your_home_directory/db/PhiX/Illumina/RTA/Sequence/Bowtie2Index/genome``
+* Set the ``THREADS 8`` line  to ``1``, though this make things quicker, we may overload the server!
+* Set the ``DATABASE Human`` to: see ``links to db`` document in GU, uncomment the line
+* Set the ``DATABASE Mouse`` to: see ``links to db`` document in GUL, uncomment the line
+* Set the ``DATABASE PhiX`` to ``/your_home_directory/db/PhiX/Illumina/RTA/Sequence/Bowtie2Index/genome``, uncomment the line
 * Add a new line for Leishmania so it looks like: 
 
-  ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa``  
+  ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa``, uncomment ht eline  
 
 Create a directory called ``FastQScreen`` and save the results your analyzed samples there. _``fastq_screen`` has not been installed globally, so type **``$fastq_screen``**, this variable contains the path where the tool was installed_
 
