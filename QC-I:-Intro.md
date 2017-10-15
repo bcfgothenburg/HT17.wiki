@@ -30,5 +30,8 @@ Set the environment by:
    cp /home/teacher3/.bashrc .
    source .bashrc
 ```
+
+This file contains the paths to some tools you will be using.
+
 ***
 ### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT17/wiki/QC-II:-Quality-check)
