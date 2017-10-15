@@ -1,7 +1,7 @@
 ### Course: HT17 Analysis-of-next-generation-sequencing-data (SC00024)
 <hr>
 
-The first thing to do when you receive data is to check its quality and the composition of the sample. There are different tools for doing so, so let's try a couple
+The first thing to do when you receive data is to check its quality and the composition of the sample. There are different tools for doing so, so let's try a couple.
 
 [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is a program
 that generates general statistics from high throughput data (and pipelines). It creates an HTML 
