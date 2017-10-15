@@ -22,7 +22,9 @@ This a collection of command line tools that preprocess FASTA/FASTQ files. We ca
 trim based on quality, etc. 
 
 Create a directory called ``Filter_fastx`` and save the results from this section there. 
-Make use of: ``fastx_clipper``, ``fastq_quality_filter`` and ``fastq_quality_trimmer``. Have a look a the files created and fill in the table.
+Make use of: ``fastx_clipper``, ``fastq_quality_filter`` and ``fastq_quality_trimmer``. Use ``AGATCGGAAGAGC`` as an adapter sequence.
+
+Have a look a the files created and fill in the table.
 
 
 ## [Trim Galore!](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/)
@@ -36,7 +38,7 @@ Run **$trim_galore** with ``--fastqc`` so you get the FastQC plots. Have a look 
 
 ## [PRINSEQ](http://prinseq.sourceforge.net/)
 
-Is a tool that generates summary statistics of sequence and quality data and that is used to filter, reformat and trim next-generation sequence data. 
+This is a tool that generates summary statistics of sequence and quality data and is used to filter, reformat and trim next-generation sequence data. 
 
 Create a directory called ``Filter_prinseq`` and save the results from this section there. 
 Run **$prinseq_lite**. Have a look a the files created and fill in the table.
