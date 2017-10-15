@@ -40,11 +40,13 @@ Now that we have all the data needed, we need to tell ``fastq_screen`` where it 
 * Set the ``DATABASE PhiX`` to ``/your_home_directory/db/PhiX/Illumina/RTA/Sequence/Bowtie2Index/genome``, uncomment the line
 * Add a new line for Leishmania so it looks like: 
 
-  ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa``, uncomment ht eline  
+  ``DATABASE<tab>Leishmania<tab>/your_home_directory/db/Leishmania_infantum_jpcm5.ASM287v2.dna.toplevel.fa``
 
-Create a directory called ``FastQScreen`` and save the results your analyzed samples there. _``fastq_screen`` has not been installed globally, so type **``$fastq_screen``**, this variable contains the path where the tool was installed_
+Create a directory called ``FastQScreen`` and save the following results of your samples there. 
 
-Once you are done, you can run ``multiqc`` on the ``FastQScreen`` to gather your output files. 
+_``fastq_screen`` has not been installed globally, so type **``$fastq_screen``**, this variable contains the path where the tool was installed_
+
+Once you are done, you can run ``multiqc`` on the ``FastQScreen`` to gather your output files, or look at the original files. 
 
 >Q. Do you have any contamination in your samples? Does the composition of the samples make sense?
 
