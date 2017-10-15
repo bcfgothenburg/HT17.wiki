@@ -35,8 +35,8 @@ Now that we have all the data needed, we need to tell ``fastq_screen`` where it 
 
 * Set the ``BOWTIE2`` line to ``/usr/local/bin/bowtie2``, uncomment the line
 * Set the ``THREADS 8`` line  to ```1``, though this make things quicker, we may overload the server!
-* Set the ``DATABASE Human`` to ``/home/erik/iGenomes/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome`` 
-* Set the ``DATABASE Mouse`` to ``/home/erik/iGenomes/Homo_sapiens/UCSC/hg19/Sequence/Bowtie2Index/genome`` 
+* Set the ``DATABASE Human`` to see ``links to db`` document in GUL
+* Set the ``DATABASE Mouse`` to see ``links to db`` document in GUL
 * Set the ``DATABASE PhiX`` to ``/your_home_directory/db/PhiX/Illumina/RTA/Sequence/Bowtie2Index/genome``
 * Add a new line for Leishmania so it looks like: 
 
