@@ -3,15 +3,22 @@
 
 **The purpose of this exercise for you to become familiar with the workflow used to analyze targeted sequencing data.**
 
->Your task is to identify possible disease causing mutation for two patients with Alpers syndrome. <br>Write a report where you shortly describe the different steps taken to identify the mutations, include details you may consider important. At the end of the report, list your candidate genes and outline how you ended up with such list.
+>Your task is to identify possible disease causing mutation for a patient with Alpers syndrome. <br><br>Write a report where you shortly describe the different steps taken to identify the mutations, include details you may consider important. At the end of the report, list your candidate genes and outline how you ended up with such list.
 
 >>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report
 
 
 ## The Data
 
-Our data involves exome sequencing data from two affected individuals with Alpers syndrome (which is a progressive neurodegenerative disorder) and one control sample from a healthy individual.
+Our data involves exome sequencing data from an affected individuala with Alpers syndrome (which is a progressive neurodegenerative disorder) and one control sample from a healthy individual.
+
 You can find the article [here](http://onlinelibrary.wiley.com/doi/10.1002/mgg3.115/full).
+
+| Sample    | Description   | 
+| --------- |:-------------:| 
+| AS_2      | Affected      | 
+| AS_ctrls  | Unaffected    | 
+
 
 ## The server
 
@@ -20,14 +27,16 @@ Connect to the server using MobaXterm (PC users) or your local Terminal (MACS us
     ssh -X your_account@rudy.biomedicine.gu.se
 ```
 
-Set the environment by:
+Set the environment:
 
 ```
    cp /home/teacher3/.bashrc .
    source .bashrc
 ```
 
-This file contains the paths to some tools you will be using.
+Copy and untar ``exome.tar.gz`` from ``/home/teacher3``.
+
+
 
 ***
 ### Next: [Exome II: QC and trimming](https://github.com/bcfgothenburg/HT17/wiki/Exome-II:-QC-and-trimming)
