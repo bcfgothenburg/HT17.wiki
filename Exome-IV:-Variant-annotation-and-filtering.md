@@ -23,12 +23,7 @@ $table_annovar.pl <your_variant_file> $humandb \
 >Q. What kind of information are we adding to our mutations? Have a look at the file with ``.hg19_multianno.txt`` extension. [Here](http://annovar.openbioinformatics.org/en/latest/user-guide/download/) you can find some information.
 
 
-Now ``paste`` the file you created from the ``VariantsToTable`` tool and the ``AS_2*hg19_multianno.txt``. Save it in a file with extension ``.tsv``.
-
-
-Inspect ``AS_1.tsv``
-
-Here are some useful values:
+Now ``paste`` the file you created from the ``VariantsToTable`` tool and the ``AS_2*hg19_multianno.txt``. Save it in a file with extension ``.tsv``. This file now has statistics and annotations for the mutations, if you have a look here is a description of some columns:
 
 | Column         | Description                                                                              |
 |----------------|------------------------------------------------------------------------------------------|
