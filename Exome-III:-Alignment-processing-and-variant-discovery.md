@@ -49,11 +49,9 @@ We will use this file later. Have a look and understand the output.
 
 SNP-callers emit a number of false-positive mutations, as any prediction program. Some of these false-positives can be
 detected and rejected by various statistical tests. Filtering or flagging the variant calls
-in the ``vcf`` file is a useful step to detect such false-positives. For this run GATK's ``Variant Filtration`` using these filtering expressions:
+in the ``vcf`` file is a useful step to detect such false-positives. For this run GATK's ``Variant Filtration`` using only this filtering expression:
 
 * --filterExpression "DP < 10.0" --filterName "LowDP" 
-* --filterExpression "FS > 60.0" --filterName "FSsnp" 
-* --filterExpression "MQ < 40.0" --filterName "MQD"
 
 These are hard filters that are applied when a variant callset is too small or when training sets are not available. Try to understand the filtering done above. You may find some info at the
 beginning of the VCF file.
