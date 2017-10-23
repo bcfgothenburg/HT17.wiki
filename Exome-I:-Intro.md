@@ -17,7 +17,7 @@ You can find the article [here](http://onlinelibrary.wiley.com/doi/10.1002/mgg3.
 | Sample    | Description   | 
 | --------- |:-------------:| 
 | AS_2      | Affected      | 
-| AS_ctrls  | Unaffected    | 
+| AS_ctrl  | Unaffected    | 
 
 
 ## The server
