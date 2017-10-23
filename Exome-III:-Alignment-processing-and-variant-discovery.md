@@ -39,7 +39,7 @@ Inspect the VCF  file you just created and get familiar with its information.
 How many SNPs do you have in each sample? Are there any
 insertions/deletions?
 
-Let's convert the VCF file into a tab delimited file. Use ``-T VariantToTable`` from **``$GenomeAnalysisTK``** and add the following Filters:
+Let's convert the VCF file into a tab delimited file. Use ``-T VariantsToTable`` from **``$GenomeAnalysisTK``** and add the following Filters:
 
 ```
 -F CHROM -F POS -F ID -F REF -F ALT -F QUAL -F FILTER -F AC -GF GT -GF AD -GF DP
