@@ -1,4 +1,4 @@
-### Course: VT17 Bioinformatics in Genomics (SC00027)
+### Course: HT17 Bioinformatics in Genomics (SC00024)
 <hr>
 
 **The purpose of this exercise for you to become familiar with the workflow used to analyze targeted sequencing data.**
