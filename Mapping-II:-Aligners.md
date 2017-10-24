@@ -5,7 +5,7 @@ Remember that depending on the type of data, there will be a better suited mappe
 
 Create a directory called ``Mappers`` and copy ``chr21_dna_R1.fastq.gz``, ``chr21_dna_R2.fastq``, ``chr21_rna_R1.fastq.gz``, ``chr21_rna_R2.fastq`` from ``/home/teacher3/Fastq``. 
 
-We could use the human genome as our reference, but since we are only working with chr21, let's just use this chromosome. This way we can practice generating the needed files for the different tools. Create a directory called ``db`` and  copy the nucleotide sequence ``chr21.fasta``  and its annotation ``genes.21.gtf``, from  ``/home/teacher3/db``. 
+We could use the human genome as our reference, but since we are only working with chr21, let's just use this chromosome. This way we can practice generating the needed files for the different tools. Create a directory called ``db`` and  copy the nucleotide sequence ``chr21.fasta``  and its annotation ``genes.chr21.gtf``, from  ``/home/teacher3/db``. 
 
 _Note: Add the ``time`` command at the beginning of your cmds, to track the time each process takes. Remember to fill in the [table](https://docs.google.com/spreadsheets/d/1i8wKOCiH4siMBE48e4gt9E9db4w_BS6OoxZDsObmgMY/edit#gid=979891047) for our evaluation_
 
