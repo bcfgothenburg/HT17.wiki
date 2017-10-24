@@ -39,4 +39,4 @@ Copy and untar ``exome.tar.gz`` from ``/home/teacher3/``. Have a look at the dif
 
 
 ***
-### Next: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/VT17/wiki/Exome-II:-QC,-filtering-and-mapping)
+### Next: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT17/wiki/Exome-II:-QC,-filtering-and-mapping)
