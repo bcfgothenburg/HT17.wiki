@@ -1,4 +1,4 @@
-### Course: VT17 Bioinformatics in Genomics (SC00027)
+### Course: HT17 Bioinformatics in Genomics (SC00024)
 <hr>
 
 Due to limit in time, we will be working with chr11. The control sample has already been analyzed from top to toe, 
