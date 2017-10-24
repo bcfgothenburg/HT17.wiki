@@ -63,5 +63,5 @@ beginning of the VCF file.
 
 ***
 ### Next: [Exome IV: Variant annotation and filtering](https://github.com/bcfgothenburg/HT17/wiki/Exome-IV:-Variant-annotation-and-filtering)
-### Previous: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/VT17/wiki/Exome-II:-QC,-filtering-and-mapping)
+### Previous: [Exome II: QC, filtering and mapping](https://github.com/bcfgothenburg/HT17/wiki/Exome-II:-QC,-filtering-and-mapping)
 
