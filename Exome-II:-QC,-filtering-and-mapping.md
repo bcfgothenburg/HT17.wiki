@@ -44,3 +44,5 @@ samtools index Alignment/AS_2.bwa.sort.fix.bam
 ***
 ### Next: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT17/wiki/Exome-III:-Alignment-processing-and-variant-discovery)
 ### Previous: [Exome I: Intro](https://github.com/bcfgothenburg/HT17/wiki/Exome-I:-Intro)
+***
+_Created by Marcela Dávila_
