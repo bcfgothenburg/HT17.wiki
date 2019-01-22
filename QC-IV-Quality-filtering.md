@@ -52,3 +52,5 @@ Remember that you can use ``multiqc`` if you want to compile all the results.
 
 ***
 ### Previous: [QC III: Library composition](https://github.com/bcfgothenburg/HT17/wiki/QC-III:-Library-composition)
+***
+_Created by Marcela Dávila_
