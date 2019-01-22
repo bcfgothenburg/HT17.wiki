@@ -64,3 +64,5 @@ Q15. What is the command to extract the accession codes _(like AY156735.1 in the
 ***
 ### Next: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/HT17/wiki/Unix-III:-Warm-up-exercises) 
 ### Previous: [Unix I: Connecting to the server](https://github.com/bcfgothenburg/HT17/wiki/Unix-I:-Connecting-to-the-server) 
+***
+_Created by Tore Samuelsson and Katarina Truvë_
