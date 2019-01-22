@@ -53,3 +53,5 @@ RNAs targeted/expressed?
 ***
 
 ### Previous: [Mapping II: Aligners](https://github.com/bcfgothenburg/HT17/wiki/Mapping-II:-Aligners)
+***
+_Created by Marcela Dávila_
