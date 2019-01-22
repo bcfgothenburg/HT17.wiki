@@ -74,3 +74,5 @@ Some mutations are slightly faded, what does this mean?
 
 ***
 ### Previous: [Exome III: Alignment processing and variant discovery](https://github.com/bcfgothenburg/HT17/wiki/Exome-III:-Alignment-processing-and-variant-discovery)
+***
+_Created by Marcela Dávila_
