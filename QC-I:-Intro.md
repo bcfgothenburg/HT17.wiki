@@ -35,5 +35,3 @@ This file contains the paths to some tools you will be using.
 
 ***
 ### Next: [QC II: Quality check](https://github.com/bcfgothenburg/HT17/wiki/QC-II:-Quality-check)
-***
-_Created by Marcela Dávila_
