@@ -43,4 +43,5 @@ Create two lists, one for each approach, listing genes with more than 9999 of co
 ***
 ### Next: [Unix VI: Disease causing mutations](https://github.com/bcfgothenburg/HT17/wiki/Unix-VI:-Disease-causing-mutations) 
 ### Previous: [Unix IV: NGS data quality](https://github.com/bcfgothenburg/HT17/wiki/Unix-IV:-NGS-data-quality) 
-
+***
+_Created by Marcela Dávila_
