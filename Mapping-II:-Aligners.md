@@ -78,3 +78,5 @@ Collect some metrics using **picard tools**.
 ***
 ### Next: [Mapping III: Visualization](https://github.com/bcfgothenburg/HT17/wiki/Mapping-III:-Visualization)
 ### Previous: [Mapping I: Intro](https://github.com/bcfgothenburg/HT17/wiki/Mapping-I:-Intro)
+***
+_Created by Marcela Dávila_
